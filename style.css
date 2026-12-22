@@ -1,272 +1,71 @@
+/* SDIT DAARUL HASANAH - Portal Persuratan */
+:root{--hijau:#0f5b3f;--hijau-tua:#093d2b;--emas:#e7ae35;--latar:#eef4ef;--putih:#fff;--teks:#17281f;--redup:#5c6d63;--garis:#d6e3da}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,"Segoe UI",sans-serif;background:var(--latar);color:var(--teks);line-height:1.6;padding:24px}
+.background-decoration{display:none}
+.container{max-width:1080px;margin:auto}
 
-/* =====================================
-   SDIT DAARUL HASANAH
-   PORTAL GENERET SURAT
-   DESIGN: CLEAN & MODERN
-===================================== */
+.header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:48px;height:48px;border-radius:50% 50% 12px 12px;background:var(--hijau);color:var(--emas);display:grid;place-items:center;font-size:20px}
+.logo-text h2{font-size:17px;line-height:1.3}
+.logo-text span{font-size:12px;color:var(--redup)}
+.header-badge{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;background:var(--putih);border:1px solid var(--garis);border-radius:99px;padding:7px 14px}
+.status-dot,.app-status span{width:8px;height:8px;border-radius:50%;background:#22b366;display:inline-block}
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* Hero: panel hijau dengan pola bintang delapan */
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;padding:56px;border-radius:32px;color:#fff;
+background-color:var(--hijau-tua);
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='%23ffffff' stroke-opacity='.07'%3E%3Cpath d='M18 18h36v36H18zM36 11l25 25-25 25-25-25z'/%3E%3C/svg%3E")}
+.hero-label{font-size:12px;font-weight:600;color:var(--emas);margin-bottom:14px;display:flex;gap:8px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;font-weight:800;margin-bottom:18px}
+.hero h1 span{display:block}
+.hero p{max-width:52ch;color:#d5e8de;font-size:15px}
+.hero-info{display:flex;flex-wrap:wrap;gap:22px;margin-top:26px;font-size:13px;font-weight:500}
+.hero-info i{color:var(--emas);margin-right:6px}
+.hero-illustration{position:relative;height:280px;display:grid;place-items:center}
+.illustration-circle{width:170px;height:220px;background:var(--putih);color:var(--hijau);border-radius:14px;display:grid;place-items:center;font-size:72px;transform:rotate(-5deg);box-shadow:14px 14px 0 var(--emas)}
+.floating-card{position:absolute;display:flex;gap:9px;align-items:center;background:var(--putih);color:var(--teks);padding:11px 16px;border-radius:12px;font-size:12px;font-weight:600;box-shadow:0 10px 24px #0005}
+.floating-card i{color:var(--hijau);font-size:17px}
+.floating-one{top:20px;left:0}
+.floating-two{bottom:14px;right:0}
+
+.application-section{margin-top:52px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.section-label{display:none}
+.section-heading h2{font-size:28px}
+.section-heading p{color:var(--redup);font-size:14px}
+.application-count{font-size:13px;font-weight:600;color:var(--hijau)}
+.application-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+
+/* Kartu berbentuk map surat */
+.application-card{--aksen:var(--hijau);position:relative;display:flex;flex-direction:column;background:var(--putih);border:1px solid var(--garis);border-top:7px solid var(--aksen);border-radius:8px 36px 18px 18px;padding:28px;transition:transform .25s,box-shadow .25s}
+.application-card:nth-child(2){--aksen:var(--emas)}
+.application-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px #0f5b3f26}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.app-icon{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;font-size:27px}
+.green{background:#def1e6;color:var(--hijau)}
+.gold{background:#fdf0d0;color:#946407}
+.app-status{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:600;color:var(--hijau)}
+.card-category{display:none}
+.card-content{flex:1}
+.card-content h3{font-size:20px;line-height:1.35;margin-bottom:10px}
+.card-content p{color:var(--redup);font-size:14px}
+.card-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin-top:24px;padding-top:18px;border-top:1px dashed var(--garis);font-size:12px;color:var(--redup)}
+button{font:600 13px Poppins,sans-serif;background:var(--hijau);color:#fff;border:0;border-radius:99px;padding:11px 20px;cursor:pointer}
+button i{margin-left:8px;transition:margin .2s}
+button:hover{background:var(--hijau-tua)}
+button:hover i{margin-left:13px}
+button:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+
+.footer{margin-top:56px}
+.footer-line{height:3px;background:linear-gradient(90deg,var(--hijau) 75%,var(--emas) 75%);margin-bottom:20px}
+.footer-content{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--redup)}
+.footer h3{color:var(--teks);font-size:15px}
+
+@media(max-width:768px){
+body{padding:14px}
+.hero{grid-template-columns:1fr;padding:32px 24px}
+.hero-illustration{display:none}
 }
-
-body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    min-height: 100vh;
-    background: linear-gradient(
-        120deg,
-        #eaf7ee 0%,
-        #f2f6e9 50%,
-        #fff6e5 100%
-    );
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 40px 20px;
-}
-
-/* CONTAINER */
-
-.container {
-    width: 100%;
-    max-width: 1150px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 360px));
-    justify-content: center;
-    gap: 30px;
-}
-
-/* HEADER */
-
-.header {
-    grid-column: 1 / -1;
-    text-align: center;
-    margin-bottom: 15px;
-    animation: fadeDown .8s ease;
-}
-
-.header h1 {
-    font-size: 42px;
-    font-weight: 750;
-    color: #23764d;
-    letter-spacing: -.8px;
-    margin-bottom: 20px;
-}
-
-.header p {
-    font-size: 19px;
-    color: #777;
-    font-weight: 400;
-}
-
-/* MENU */
-
-.menu {
-    display: contents;
-}
-
-/* CARD */
-
-.card {
-    width: 100%;
-    min-height: 260px;
-    padding: 35px 25px;
-    border: none;
-    outline: none;
-    border-radius: 24px;
-    background: #fff;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-
-    cursor: pointer;
-    font-family: inherit;
-
-    box-shadow:
-        0 12px 30px rgba(46, 75, 48, .10),
-        0 3px 8px rgba(46, 75, 48, .03);
-
-    transition:
-        transform .35s ease,
-        box-shadow .35s ease;
-
-    animation: fadeUp .8s ease both;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-    box-shadow:
-        0 20px 40px rgba(46, 75, 48, .15),
-        0 5px 12px rgba(46, 75, 48, .05);
-}
-
-/* ICON */
-
-.card > :first-child {
-    font-size: 53px;
-    margin-bottom: 17px;
-    line-height: 1.2;
-    transition: transform .35s ease;
-}
-
-.card:hover > :first-child {
-    transform: scale(1.12);
-}
-
-/* TITLE */
-
-.card h3 {
-    font-size: 22px;
-    font-weight: 700;
-    color: #23764d;
-    line-height: 1.4;
-    margin-bottom: 13px;
-    text-transform: uppercase;
-}
-
-/* DESCRIPTION */
-
-.card p {
-    max-width: 300px;
-    font-size: 16px;
-    line-height: 1.5;
-    color: #707070;
-    font-weight: 400;
-}
-
-/* FOOTER */
-
-.footer {
-    grid-column: 1 / -1;
-    text-align: center;
-    margin-top: 35px;
-    font-size: 15px;
-    color: #888;
-    font-weight: 400;
-    animation: fadeUp 1s ease;
-}
-
-/* ANIMATION */
-
-@keyframes fadeDown {
-    from {
-        opacity: 0;
-        transform: translateY(-20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* TABLET */
-
-@media (max-width: 768px) {
-    body {
-        padding: 50px 20px;
-    }
-
-    .container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
-    }
-
-    .header h1 {
-        font-size: 34px;
-    }
-
-    .header p {
-        font-size: 16px;
-    }
-
-    .card {
-        min-height: 240px;
-        padding: 25px 15px;
-    }
-
-    .card h3 {
-        font-size: 17px;
-    }
-
-    .card p {
-        font-size: 13px;
-    }
-}
-
-/* MOBILE */
-
-@media (max-width: 550px) {
-    body {
-        padding: 45px 20px;
-    }
-
-    .container {
-        grid-template-columns: 1fr;
-        max-width: 380px;
-        gap: 20px;
-    }
-
-    .header {
-        margin-bottom: 20px;
-    }
-
-    .header h1 {
-        font-size: 29px;
-        line-height: 1.3;
-        margin-bottom: 12px;
-    }
-
-    .header p {
-        font-size: 14px;
-    }
-
-    .card {
-        min-height: 225px;
-        border-radius: 20px;
-    }
-
-    .card > :first-child {
-        font-size: 47px;
-    }
-
-    .card h3 {
-        font-size: 18px;
-    }
-
-    .card p {
-        font-size: 13px;
-    }
-
-    .footer {
-        margin-top: 15px;
-        font-size: 12px;
-    }
-}
-
-/* REDUCE MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
-    }
-}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
