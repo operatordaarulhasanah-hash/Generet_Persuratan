@@ -1,42 +1,244 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Generet Persuratan</title>
+
+    <title>Portal Persuratan | SDIT Daarul Hasanah</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
-<div class="container">
+    <div class="background-decoration decoration-one"></div>
+    <div class="background-decoration decoration-two"></div>
 
-    <div class="header">
-        <h1>SDIT Daarul Hasanah</h1>
-        <p>Portal Aplikasi Generet Surat Otomatis</p>
-    </div>
+    <main class="container">
 
-    <div class="menu">
-        <button class="card" onclick="bukaWeb('https://mujahidcorporation.github.io/Surat_Keterangan_Aktif/')">
-            📄
-            <h3>GENERET SURAT KETERANGAN AKTIF</h3>
-            <p>Membuat Surat Keterangan Aktif secara otomatis</p>
-        </button>
-    </div>
-     <div class="menu">
-        <button class="card" onclick="bukaWeb('https://operatordaarulhasanah-hash.github.io/Surat_Berkelakuan_Baik/')">
-            📄
-            <h3>GENERET SURAT KETERANGAN SISWA BERKELAKUAN BAIK</h3>
-            <p>Membuat Surat Keterangan Siswa Berkelakuan Baik secara otomatis</p>
-        </button>
-    </div>
+        <!-- HEADER -->
+        <header class="header">
 
-    <div class="footer">
-        © 2026 SDIT Daarul Hasanah
-    </div>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
 
-</div>
+                <div class="logo-text">
+                    <h2>SDIT Daarul Hasanah</h2>
+                    <span>Digital Administration System</span>
+                </div>
+            </div>
 
-<script src="script.js"></script>
+            <div class="header-badge">
+                <span class="status-dot"></span>
+                SISTEM ONLINE
+            </div>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="hero-label">
+                    <i class="fa-solid fa-file-signature"></i>
+                    PORTAL ADMINISTRASI SEKOLAH
+                </div>
+
+                <h1>
+                    Layanan Persuratan
+                    <span>Digital Sekolah.</span>
+                </h1>
+
+                <p>
+                    Selamat datang di portal layanan persuratan
+                    SDIT Daarul Hasanah. Buat berbagai dokumen
+                    administrasi sekolah dengan lebih mudah,
+                    cepat, dan praktis.
+                </p>
+
+                <div class="hero-info">
+                    <div>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Sistem Terintegrasi
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-bolt"></i>
+                        Proses Lebih Cepat
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-illustration">
+                <div class="illustration-circle">
+                    <i class="fa-solid fa-file-circle-check"></i>
+                </div>
+
+                <div class="floating-card floating-one">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span>Dokumen Digital</span>
+                </div>
+
+                <div class="floating-card floating-two">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Generate Otomatis</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- APPLICATION SECTION -->
+        <section class="application-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">DAFTAR LAYANAN</span>
+                    <h2>Aplikasi Persuratan</h2>
+                    <p>Pilih layanan surat yang ingin kamu buat.</p>
+                </div>
+
+                <div class="application-count">
+                    <i class="fa-solid fa-layer-group"></i>
+                    02 Aplikasi
+                </div>
+
+            </div>
+
+
+            <div class="application-grid">
+
+                <!-- APLIKASI 1 -->
+                <div class="application-card">
+
+                    <div class="card-top">
+                        <div class="app-icon green">
+                            <i class="fa-solid fa-file-circle-check"></i>
+                        </div>
+
+                        <span class="app-status">
+                            <span></span> AKTIF
+                        </span>
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="card-category">LAYANAN SISWA</span>
+
+                        <h3>Surat Keterangan Aktif</h3>
+
+                        <p>
+                            Pembuatan surat keterangan aktif siswa
+                            secara otomatis untuk kebutuhan administrasi
+                            pendidikan dan keperluan lainnya.
+                        </p>
+
+                    </div>
+
+                    <div class="card-footer">
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            Praktis & Otomatis
+                        </span>
+
+                        <button onclick="bukaWeb('https://mujahidcorporation.github.io/Surat_Keterangan_Aktif/')">
+                            Buka Aplikasi
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- APLIKASI 2 -->
+                <div class="application-card">
+
+                    <div class="card-top">
+                        <div class="app-icon gold">
+                            <i class="fa-solid fa-file-shield"></i>
+                        </div>
+
+                        <span class="app-status">
+                            <span></span> AKTIF
+                        </span>
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="card-category">LAYANAN SISWA</span>
+
+                        <h3>Surat Keterangan Berkelakuan Baik</h3>
+
+                        <p>
+                            Pembuatan surat keterangan siswa berkelakuan
+                            baik secara otomatis untuk menunjang kebutuhan
+                            administrasi siswa.
+                        </p>
+
+                    </div>
+
+                    <div class="card-footer">
+
+                        <span>
+                            <i class="fa-solid fa-clock"></i>
+                            Praktis & Otomatis
+                        </span>
+
+                        <button onclick="bukaWeb('https://operatordaarulhasanah-hash.github.io/Surat_Berkelakuan_Baik/')">
+                            Buka Aplikasi
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="footer-line"></div>
+
+            <div class="footer-content">
+
+                <div>
+                    <h3>SDIT Daarul Hasanah</h3>
+                    <p>Mewujudkan Generasi Robbani.</p>
+                </div>
+
+                <div class="footer-copy">
+                    © 2026 SDIT Daarul Hasanah.
+                    <br>
+                    Digital Administration Portal.
+                </div>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
